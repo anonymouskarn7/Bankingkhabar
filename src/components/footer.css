@@ -1,0 +1,185 @@
+/* src/components/footer.css */
+
+.footer-section {
+  background: linear-gradient(to right, #061127, #07152f);
+  color: #d6d9df;
+  padding-top: 55px;
+  margin-top: 50px;
+}
+
+/* LOGO */
+.footer-logo {
+  width: 240px;
+  background: white;
+  padding: 8px;
+  border-radius: 6px;
+  margin-bottom: 30px;
+}
+
+/* DESCRIPTION */
+.footer-desc {
+  font-size: 16px;
+  line-height: 1.9;
+  color: #b8bfcc;
+  margin-bottom: 28px;
+  max-width: 90%;
+  font-weight: 400;
+}
+
+/* SOCIAL */
+.footer-social a {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.10);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.footer-social a:hover {
+  background: white;
+  color: #07152f;
+}
+
+/* TITLE */
+.footer-title {
+  color: white;
+  margin-bottom: 24px;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+/* CONTACT */
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 16px;
+  color: #c8ced8;
+  font-weight: 400;
+}
+
+.contact-item svg {
+  color: white;
+  min-width: 16px;
+  font-size: 14px;
+}
+
+.contact-item p {
+  margin: 0;
+  font-size: 16px;
+  color: white;
+  font-weight: 400;
+}
+
+.contact-item small {
+  color: #9ba4b3;
+  display: block;
+  margin-bottom: 2px;
+  font-size: 13px;
+}
+
+/* TEAM */
+.team-card {
+  background: rgba(255, 255, 255, 0.06);
+  padding: 16px 18px;
+  border-radius: 10px;
+  width: 85%;
+}
+
+.team-card small {
+  color: #8d96a5;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+.team-card h6 {
+  margin-top: 6px;
+  font-size: 18px;
+  color: white;
+  font-weight: 500;
+}
+
+/* BOTTOM */
+.footer-bottom {
+  margin-top: 50px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 18px 0;
+}
+
+.footer-bottom p {
+  color: #9ca6b5;
+  font-size: 14px;
+  margin: 0;
+}
+
+.english-edition {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #c6ced8;
+  font-size: 14px;
+}
+
+.scroll-top {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+  .footer-section {
+    text-align: center;
+  }
+
+  .footer-desc {
+    max-width: 100%;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+
+  .contact-item {
+    justify-content: center;
+  }
+
+  .team-card {
+    width: 100%;
+  }
+
+  .footer-title {
+    margin-top: 25px;
+  }
+
+  .footer-bottom {
+    text-align: center;
+  }
+
+  .bottom-right {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+.footer-container{
+    max-width: 600px;
+}
